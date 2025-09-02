@@ -1,1 +1,1 @@
-this is my jenkins test file
+pipeline{agent any:stages{stage('Test'){steps{echo'Hello from jenkins'}}}}
